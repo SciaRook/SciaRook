@@ -12,27 +12,25 @@ INCLUDE_PRIVATE = True
 # Info
 SECTIONS = [
     ("host", [
-        ("OS", "Arch Linux, Windows 11"),
+        ("OS", "Fedora, Windows 11"),
         ("Uptime", "{uptime}"),
-        ("Shell", "zsh + tmux"),
+        ("Shell", "bash"),
         ("Editor", "Neovim, VS Code"),
         ("Terminal", "Alacritty"),
     ]),
     ("stack", [
         ("Languages.Primary", "Rust, TypeScript"),
-        ("Languages.Also", "Python, Kotlin, Bash"),
+        ("Languages.Also", "Python, Bash"),
         ("Frameworks", "Tauri v2, React"),
-        ("Security", "Burp Suite, ffuf, Ghidra"),
-        ("Languages.Real", "English"),
+        ("Security", "Burp Suite, Wireshark, BloodHound"),
+        ("Languages.Real", "English, Bulgarian, Dutch"),
     ]),
     ("projects", [
-        ("Current", "RedString (private)"),
-        ("Public", "zizz - a sleep you can watch"),
-        ("Interests", "appsec, CLI tooling, reversing"),
+        ("Current", "RedString (private), zizz"),
+        ("Interests", "appsec, pentesting"),
     ]),
     ("contact", [
         ("GitHub", "@" + GITHUB_USER),
-        ("LinkedIn", "scia-craven"),
     ]),
     ("stats", [
         ("Repos", "{repos} {{contributed to {contributed}}}"),
