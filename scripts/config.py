@@ -26,7 +26,7 @@ SECTIONS = [
         ("Languages.Real", "English, Bulgarian, Dutch"),
     ]),
     ("projects", [
-        ("Current", "RedString (private), zizz"),
+        ("Current", "RedString, zizz"),
         ("Interests", "appsec, pentesting"),
     ]),
     ("contact", [
