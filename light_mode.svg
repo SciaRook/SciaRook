@@ -55,7 +55,7 @@
 <text x="483.7" y="219.2"><tspan fill="#d0d7de">---------</tspan></text>
 <text x="483.7" y="257.2"><tspan fill="#d0d7de">-- </tspan><tspan fill="#656d76">host</tspan><tspan fill="#d0d7de"> ----------------------------------------------</tspan></text>
 <text x="483.7" y="276.2"><tspan fill="#0969da">OS:</tspan><tspan fill="#d0d7de"> ............................... </tspan><tspan fill="#1f2328">Fedora, Windows 11</tspan></text>
-<text x="483.7" y="295.2"><tspan fill="#0969da">Uptime:</tspan><tspan fill="#d0d7de"> ................... </tspan><tspan fill="#1f2328">8 years, 5 months, 26 days</tspan></text>
+<text x="483.7" y="295.2"><tspan fill="#0969da">Uptime:</tspan><tspan fill="#d0d7de"> .................... </tspan><tspan fill="#1f2328">8 years, 6 months, 0 days</tspan></text>
 <text x="483.7" y="314.2"><tspan fill="#0969da">Shell:</tspan><tspan fill="#d0d7de"> .......................................... </tspan><tspan fill="#1f2328">bash</tspan></text>
 <text x="483.7" y="333.2"><tspan fill="#0969da">Editor:</tspan><tspan fill="#d0d7de"> .............................. </tspan><tspan fill="#1f2328">Neovim, VS Code</tspan></text>
 <text x="483.7" y="352.2"><tspan fill="#0969da">Terminal:</tspan><tspan fill="#d0d7de"> .................................. </tspan><tspan fill="#1f2328">Alacritty</tspan></text>
@@ -66,14 +66,14 @@
 <text x="483.7" y="466.2"><tspan fill="#0969da">Security:</tspan><tspan fill="#d0d7de"> .......... </tspan><tspan fill="#1f2328">Burp Suite, Wireshark, BloodHound</tspan></text>
 <text x="483.7" y="485.2"><tspan fill="#0969da">Languages.Real:</tspan><tspan fill="#d0d7de"> ............ </tspan><tspan fill="#1f2328">English, Bulgarian, Dutch</tspan></text>
 <text x="483.7" y="523.2"><tspan fill="#d0d7de">-- </tspan><tspan fill="#656d76">projects</tspan><tspan fill="#d0d7de"> ------------------------------------------</tspan></text>
-<text x="483.7" y="542.2"><tspan fill="#0969da">Current:</tspan><tspan fill="#d0d7de"> ................... </tspan><tspan fill="#1f2328">RedString (private), zizz</tspan></text>
+<text x="483.7" y="542.2"><tspan fill="#0969da">Current:</tspan><tspan fill="#d0d7de"> ............................. </tspan><tspan fill="#1f2328">RedString, zizz</tspan></text>
 <text x="483.7" y="561.2"><tspan fill="#0969da">Interests:</tspan><tspan fill="#d0d7de"> ........................ </tspan><tspan fill="#1f2328">appsec, pentesting</tspan></text>
 <text x="483.7" y="599.2"><tspan fill="#d0d7de">-- </tspan><tspan fill="#656d76">contact</tspan><tspan fill="#d0d7de"> -------------------------------------------</tspan></text>
 <text x="483.7" y="618.2"><tspan fill="#0969da">GitHub:</tspan><tspan fill="#d0d7de"> .................................... </tspan><tspan fill="#1f2328">@SciaRook</tspan></text>
 <text x="483.7" y="656.2"><tspan fill="#d0d7de">-- </tspan><tspan fill="#656d76">stats</tspan><tspan fill="#d0d7de"> ---------------------------------------------</tspan></text>
 <text x="483.7" y="675.2"><tspan fill="#0969da">Repos:</tspan><tspan fill="#d0d7de"> ......................... </tspan><tspan fill="#1f2328">20 </tspan><tspan fill="#bc4c00">{contributed to 1}</tspan></text>
 <text x="483.7" y="694.2"><tspan fill="#0969da">Stars:</tspan><tspan fill="#d0d7de"> ............................................. </tspan><tspan fill="#1f2328">2</tspan></text>
-<text x="483.7" y="713.2"><tspan fill="#0969da">Commits:</tspan><tspan fill="#d0d7de"> ....................................... </tspan><tspan fill="#1f2328">1,150</tspan></text>
+<text x="483.7" y="713.2"><tspan fill="#0969da">Commits:</tspan><tspan fill="#d0d7de"> ....................................... </tspan><tspan fill="#1f2328">1,180</tspan></text>
 <text x="483.7" y="732.2"><tspan fill="#0969da">Followers:</tspan><tspan fill="#d0d7de"> ......................................... </tspan><tspan fill="#1f2328">2</tspan></text>
-<text x="483.7" y="751.2"><tspan fill="#0969da">Lines of code:</tspan><tspan fill="#d0d7de"> ........ </tspan><tspan fill="#1f2328">525,295 </tspan><tspan fill="#bc4c00">{</tspan><tspan fill="#1a7f37">+1,086,076,</tspan><tspan fill="#bc4c00"> </tspan><tspan fill="#cf222e">-560,781</tspan><tspan fill="#bc4c00">}</tspan></text>
+<text x="483.7" y="751.2"><tspan fill="#0969da">Lines of code:</tspan><tspan fill="#d0d7de"> ........ </tspan><tspan fill="#1f2328">526,100 </tspan><tspan fill="#bc4c00">{</tspan><tspan fill="#1a7f37">+1,087,269,</tspan><tspan fill="#bc4c00"> </tspan><tspan fill="#cf222e">-561,169</tspan><tspan fill="#bc4c00">}</tspan></text>
 </g></svg>
